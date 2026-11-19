@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(db\.sql|create-admin\.php)$">
+    Require all denied
+</FilesMatch>

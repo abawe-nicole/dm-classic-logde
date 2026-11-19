@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an account | DM Classic Lodge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav>
+    <a class="logo" href="index.html">DM Classic Lodge</a>
+    <ul>
+        <li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li>
+        <li><a href="booking.html">Booking</a></li><li><a href="login.html">Login</a></li>
+    </ul>
+</nav></header>
+<main>
+    <section class="login-section">
+        <div class="login-box">
+            <p class="eyebrow">Guest account</p>
+            <h2>Create your account</h2>
+            <p>Register to see bookings you make while signed in.</p>
+            <div class="notice error" data-status role="status" aria-live="polite" hidden></div>
+            <form action="register.php" method="post">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" maxlength="120" autocomplete="name" required>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+                <label for="password">Password (at least 8 characters)</label>
+                <input id="password" name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+                <label for="confirm-password">Confirm password</label>
+                <input id="confirm-password" name="confirm_password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+                <button type="submit">Create account</button>
+            </form>
+            <p class="register-text">Already registered? <a href="login.html">Log in</a></p>
+        </div>
+    </section>
+</main>
+<footer><h3>DM Classic Lodge</h3><p>Singida, Tanzania · +255 763 480 752</p><p>&copy; 2026 DM Classic Lodge. All rights reserved.</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a stay | DM Classic Lodge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav>
+    <a class="logo" href="index.html">DM Classic Lodge</a>
+    <ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="rooms.html">Rooms</a></li><li><a href="booking.html">Booking</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="login.html">Login</a></li>
+    </ul>
+</nav></header>
+<main>
+    <section class="page-hero"><div><p class="eyebrow">Start planning</p><h1>Request a booking</h1><p>Send your dates and room preference. The lodge will confirm availability.</p></div></section>
+    <section class="booking-section">
+        <div class="booking-box">
+            <h2>Reservation request</h2>
+            <p>Submitting this form sends a request; it does not guarantee a confirmed reservation.</p>
+            <div class="notice" data-status role="status" aria-live="polite" hidden></div>
+            <form action="booking.php" method="post">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" maxlength="120" autocomplete="name" required>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel" required>
+                <label for="room">Room type</label>
+                <select id="room" name="room" required>
+                    <option value="single">Single room</option>
+                    <option value="double">Double room</option>
+                    <option value="suite">Classic suite</option>
+                </select>
+                <label for="checkin">Check-in date</label>
+                <input id="checkin" name="checkin" type="date" required>
+                <label for="checkout">Check-out date</label>
+                <input id="checkout" name="checkout" type="date" required>
+                <label for="guests">Number of guests</label>
+                <input id="guests" name="guests" type="number" min="1" max="10" value="1" required>
+                <p id="capacity-message" class="notice" hidden></p>
+                <label for="message">Special requests (optional)</label>
+                <textarea id="message" name="message" maxlength="2000"></textarea>
+                <button type="submit">Send booking request</button>
+            </form>
+        </div>
+    </section>
+</main>
+<footer><h3>DM Classic Lodge</h3><p>Singida, Tanzania · +255 763 480 752</p><p><a href="mailto:info@dmclassiclodge.com">info@dmclassiclodge.com</a></p><p>&copy; 2026 DM Classic Lodge. All rights reserved.</p></footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
